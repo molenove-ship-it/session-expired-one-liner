@@ -1,6 +1,8 @@
 # Your Session Has Expired: The One-Line Version That Hurts
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-bounty-blue)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+[![make.fun bounty](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e.svg)](https://make.fun/bounty/u-azazex-your-session-has-expired-the-one-line-6bbcc24e)
+![rank](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/molenove-ship-it/session-expired-one-liner/rank.svg)
+![reward](https://make.fun/badge/u-azazex-your-session-has-expired-the-one-line-6bbcc24e/molenove-ship-it/session-expired-one-liner/reward.svg)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 An entry for the make.fun bounty
